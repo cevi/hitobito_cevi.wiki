@@ -1,4 +1,4 @@
-Untenstehende Prozedur wurde am 03.07.2024 mit ArchLinux erfolgreich ausgeführt.
+Untenstehende Prozedur wurde am 03.07.2024 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 02.07.2024 (V2.2.0) ausgelegt.
 
 # Vorbereiten
 
