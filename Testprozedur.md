@@ -16,8 +16,9 @@
   * [ ] Rechnung drucken
   * [ ] Rechnung per Mail senden
 * Ortsgruppen
-  * [ ] Neue Ortsgruppe erstellen
+  * [ ] Neue Ortsgruppe inkl. Jungschar, Verein und Vorstand erstellen
   * [ ] Neue Kinder erfassen
+  * [ ] Neue Leiter erfassen
 * Anlässe
   * [ ] Neuen Anlass erstellen
   * [ ] Für einen Anlass anmelden
