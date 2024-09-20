@@ -2,28 +2,28 @@
 
 ## Cevi spezifisch
 
-* Bestandesmeldung
+* [ ] Bestandesmeldung
 
 ## Wichtige Funktionen
 
 * Abos
-  * Neues Abo erstellen
-  * Für ein Abo anmelden
+  * [ ] Neues Abo erstellen
+  * [ ] Für ein Abo anmelden
 * Rechnungen
-  * Neue Rechnung erstellen
+  * [ ] Neue Rechnung erstellen
 * Ortsgruppen
-  * Neue Ortsgruppe erstellen
-  * Neue Kinder erfassen
+  * [ ] Neue Ortsgruppe erstellen
+  * [ ] Neue Kinder erfassen
 * Anlässe
-  * Neuen Anlass erstellen
-  * Für einen Anlass anmelden
-  * Für einen Anlass extern anmelden
+  * [ ] Neuen Anlass erstellen
+  * [ ] Für einen Anlass anmelden
+  * [ ] Für einen Anlass extern anmelden
 * Kurse
-  * Neuen Kurs erstellen
-  * Für einen Kurs anmelden
-  * Für einen Kurs extern anmelden
-  * Export Teilnehmerliste
-* Schnellsuche
+  * [ ] Neuen Kurs erstellen
+  * [ ] Für einen Kurs anmelden
+  * [ ] Für einen Kurs extern anmelden
+  * [ ] Export Teilnehmerliste
+* [ ] Schnellsuche
 * Sicherheit
-  * Passwort überschreiben
-  * Rollen die auf mich Zugriff haben auflisten
+  * [ ] Passwort überschreiben
+  * [ ] Rollen die auf mich Zugriff haben auflisten
