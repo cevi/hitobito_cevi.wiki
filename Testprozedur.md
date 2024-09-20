@@ -27,3 +27,7 @@
 * Sicherheit
   * [ ] Passwort überschreiben
   * [ ] Rollen die auf mich Zugriff haben auflisten
+* API
+  * [ ] Person API
+  * [ ] Event API
+  * [ ] Course API
