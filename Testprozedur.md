@@ -1,8 +1,11 @@
 # Testfälle
 
+# Allgemeine Testfälle
+
 ## Cevi spezifisch
 
 * [ ] Bestandesmeldung
+* [ ] Spenderschutz
 
 ## Wichtige Funktionen
 
@@ -22,17 +25,37 @@
 * Anlässe
   * [ ] Neuen Anlass erstellen
   * [ ] Für einen Anlass anmelden
+  * [ ] Via Elternzugang für einen Anlass anmelden
+  * [ ] Von einem Anlass abmelden
   * [ ] Für einen Anlass extern anmelden
 * Kurse
   * [ ] Neuen Kurs erstellen
   * [ ] Für einen Kurs anmelden
   * [ ] Für einen Kurs extern anmelden
+  * [ ] Via Elternzugang für einen Kurs anmelden
   * [ ] Export Teilnehmerliste
 * [ ] Schnellsuche
 * Sicherheit
+  * [ ] Login senden
   * [ ] Passwort überschreiben
+  * [ ] Login sperren/Login entsperren
   * [ ] Rollen die auf mich Zugriff haben auflisten
+  * [ ] 2FA einrichten für einen Benutzer wo das nicht notwendig wäre
+  * [ ] 2FA einrichten beim ersten Login mit einem Benutzer wo das erzwungen wird
+  * [ ] Neuen API Key erstellen
 * API
-  * [ ] Person API
-  * [ ] Event API
-  * [ ] Course API
+  * [ ] [Swagger UI](https://cevi.puzzle.ch/api-docs/index.html)
+  * [ ] Person API -> Mitglieder einer Gruppe
+    * [ ] Personen Detail
+  * [ ] Event API -> Anlässe einer Gruppe
+  * [ ] Course API -> Kurse einer Gruppe
+
+## Ausführungen
+
+Testrun für 01.10.2024: https://github.com/cevi/hitobito_cevi/issues/227
+  * https://github.com/hitobito/hitobito_cevi/issues/145
+  * https://github.com/hitobito/hitobito/issues/2632
+  * https://github.com/hitobito/hitobito/issues/2873
+  * https://github.com/hitobito/hitobito/issues/2876
+  * https://github.com/hitobito/hitobito/issues/2874
+  * https://github.com/hitobito/hitobito/issues/2890
