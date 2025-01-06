@@ -1,4 +1,7 @@
-Untenstehende Prozedur wurde am 03.07.2024 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 02.07.2024 (V2.2.0) ausgelegt.
+Untenstehende Prozedur wurde am 06.01.2025 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 01.10.2024 (V2.3.7, wurde verspätet geliefert) ausgelegt.
+
+![image](https://github.com/user-attachments/assets/ff102839-170d-4100-aa04-32a68509d17e)
+
 
 # Vorbereiten
 
@@ -10,10 +13,10 @@ Nachfolgende Schritte laden den Hauptcode von Hitobito, die Erweiterungen der Ju
 ```
 git clone https://github.com/hitobito/development.git
 cd development
-git reset --hard 2855b0b
-(cd app && git clone --branch 2.2.0 https://github.com/hitobito/hitobito.git)
-(cd app && git clone --branch 2.2.0 https://github.com/hitobito/hitobito_youth.git)
-(cd app && git clone --branch 2.2.0 https://github.com/hitobito/hitobito_cevi.git)
+git reset --hard 70685e9
+(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito.git)
+(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito_youth.git)
+(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito_cevi.git)
 docker volume remove hitobito_bundle
 docker volume remove hitobito_yarn_cache
 docker volume create hitobito_bundle
