@@ -25,10 +25,10 @@
   * [ ] Neue Leiter erfassen
 * Anlässe
   * [ ] Neuen Anlass erstellen
-  * [ ] Für einen Anlass anmelden
+  * [ ] Für einen Anlass anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Via Elternzugang für einen Anlass anmelden
-  * [ ] Von einem Anlass abmelden
-  * [ ] Für einen Anlass extern anmelden
+  * [ ] Von einem Anlass abmelden -> Abmeldebestätigung per Mailtrap.io erhalten
+  * [ ] Für einen Anlass extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
 * Kurse
   * [ ] Neuen Kurs erstellen
   * [ ] Für einen Kurs anmelden
