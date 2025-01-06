@@ -52,10 +52,16 @@
 
 ## Ausführungen
 
-Testrun für 01.10.2024: https://github.com/cevi/hitobito_cevi/issues/227
-  * https://github.com/hitobito/hitobito_cevi/issues/145
-  * https://github.com/hitobito/hitobito/issues/2632
-  * https://github.com/hitobito/hitobito/issues/2873
-  * https://github.com/hitobito/hitobito/issues/2876
-  * https://github.com/hitobito/hitobito/issues/2874
-  * https://github.com/hitobito/hitobito/issues/2890
+  * [Testrun für 01.10.2024](https://github.com/cevi/hitobito_cevi/issues/227)
+  * [Testrun für 14.01.2025](https://github.com/cevi/hitobito_cevi/issues/234)
+
+## Erfasste Issues
+
+  * [Bestandesmeldungsperiode visuelle Bugs](https://github.com/hitobito/hitobito_cevi/issues/145)
+  * [ABOS: An-/Abmelden führt zu Fehlermeldung E404](https://github.com/hitobito/hitobito/issues/2632)
+  * [Zustimmung Datenschutzerklärung wird bei Validierungsfehler wieder zurückgesetzt](https://github.com/hitobito/hitobito/issues/2873)
+  * [API Aufruf führt zu "internal server error" sofern man bereits angemeldet ist](https://github.com/hitobito/hitobito/issues/2890)
+
+Behoben:
+  * [Anlass erstellen: Komisches Verhalten mit Pflichtfeld AHV-Nummer](https://github.com/hitobito/hitobito/issues/2876)
+  * [Aktivierung von 2FA funktioniert nicht mit Leerzeichen im Code](https://github.com/hitobito/hitobito/issues/2874)
