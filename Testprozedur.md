@@ -17,10 +17,11 @@
   * [ ] Neue Rechnung erstellen
   * [ ] Rechnung stornieren
   * [ ] Rechnung drucken
-  * [ ] Rechnung per Mail senden
+  * [ ] Rechnung per Mail senden und in Mailtrap.io prüfen
 * Ortsgruppen
-  * [ ] Neue Ortsgruppe inkl. Jungschar, Verein und Vorstand erstellen
-  * [ ] Neue Kinder erfassen
+  * [ ] Neue Ortsgruppe inkl. Jungschar, Stufe, Verein und Vorstand erstellen
+  * [ ] Neue Kinder erfassen (Hinweis: muss mit einer Abteilungsrolle gemacht werden)
+  * [ ] Eltern als Verwalter für ein Kind erfassen = Elternzugang
   * [ ] Neue Leiter erfassen
 * Anlässe
   * [ ] Neuen Anlass erstellen
