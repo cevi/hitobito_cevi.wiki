@@ -30,8 +30,8 @@
   * [ ] Von einem Anlass abmelden -> Abmeldebestätigung per Mailtrap.io erhalten
   * [ ] Für einen Anlass extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
 * Kurse
-  * [ ] Neuen Kurs erstellen
-  * [ ] Für einen Kurs anmelden
+  * [ ] Neuen Kurs erstellen (externe Anmeldung aktivieren, Offen zur Anmeldung)
+  * [ ] Für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Für einen Kurs extern anmelden
   * [ ] Via Elternzugang für einen Kurs anmelden
   * [ ] Export Teilnehmerliste
