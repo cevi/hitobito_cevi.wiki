@@ -32,17 +32,15 @@
 * Kurse
   * [ ] Neuen Kurs erstellen (externe Anmeldung aktivieren, Offen zur Anmeldung)
   * [ ] Für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
-  * [ ] Für einen Kurs extern anmelden
-  * [ ] Via Elternzugang für einen Kurs anmelden
+  * [ ] Für einen Kurs extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
+  * [ ] Via Elternzugang für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Export Teilnehmerliste
 * [ ] Schnellsuche
 * Sicherheit
-  * [ ] Login senden
-  * [ ] Passwort überschreiben
-  * [ ] Login sperren/Login entsperren
+  * [ ] Login senden -> Mail in Mailtrap.io erhalten
+  * [ ] Passwort überschreiben - Mail in Mailtrap.io erhalten
+  * [ ] Login sperren/Login entsperren -> Gibt keine Mails
   * [ ] Rollen die auf mich Zugriff haben auflisten
-  * [ ] 2FA einrichten für einen Benutzer wo das nicht notwendig wäre
-  * [ ] 2FA einrichten beim ersten Login mit einem Benutzer wo das erzwungen wird
   * [ ] Neuen API Key erstellen
 * API
   * [ ] [Swagger UI](https://cevi.puzzle.ch/api-docs/index.html)
