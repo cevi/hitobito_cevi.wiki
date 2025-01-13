@@ -44,10 +44,9 @@
   * [ ] Neuen API Key erstellen
 * API
   * [ ] [Swagger UI](https://cevi.puzzle.ch/api-docs/index.html)
-  * [ ] Person API -> Mitglieder einer Gruppe
-    * [ ] Personen Detail
-  * [ ] Event API -> Anlässe einer Gruppe
-  * [ ] Course API -> Kurse einer Gruppe
+  * [ ] /api/groups/{id} -> Eine Gruppe abrufen
+  * [ ] /api/people/{id} Personen Detail
+  * [ ] /api/event/{id} -> Einen Anlass abrufen
 
 ## Ausführungen
 
