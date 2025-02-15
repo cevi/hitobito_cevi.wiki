@@ -1,6 +1,6 @@
-Untenstehende Prozedur wurde am 06.01.2025 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 01.10.2024 (V2.3.7, wurde verspätet geliefert) ausgelegt.
+Untenstehende Prozedur wurde am 15.02.2025 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 15.01.2025 (V2.4.5) ausgelegt.
 
-![image](https://github.com/user-attachments/assets/ff102839-170d-4100-aa04-32a68509d17e)
+![image](https://github.com/user-attachments/assets/d57db11c-e873-4572-a27a-c7870883237e)
 
 
 # Vorbereiten
@@ -13,10 +13,10 @@ Nachfolgende Schritte laden den Hauptcode von Hitobito, die Erweiterungen der Ju
 ```
 git clone https://github.com/hitobito/development.git
 cd development
-git reset --hard 70685e9
-(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito.git)
-(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito_youth.git)
-(cd app && git clone --branch 2.3.7 https://github.com/hitobito/hitobito_cevi.git)
+git reset --hard dfe2fcc
+(cd app && git clone --branch 2.4.5 https://github.com/hitobito/hitobito.git)
+(cd app && git clone --branch 2.4.5 https://github.com/hitobito/hitobito_youth.git)
+(cd app && git clone --branch 2.4.5 https://github.com/hitobito/hitobito_cevi.git)
 docker volume remove hitobito_bundle
 docker volume remove hitobito_yarn_cache
 docker volume create hitobito_bundle
@@ -27,6 +27,9 @@ docker volume create hitobito_yarn_cache
 
 ```
 docker compose pull   # lädt alle Container herunter
+
+Es gab bei mir Fehler wegen einem fehlenden Gemfile.lock. Ich musste in der Datei development/docker-compose.yml sowohl beim webpack wie auch beim rails container die Zeile `- ./docker/rails/Gemfile.lock:/usr/src/app/hitobito/Gemfile.lock` unter volumes entfernen.
+
 docker compose up -d  # startet die Container im Hintergrund
 docker-compose logs --follow rails # verfolgt den Startprozess
 ```
