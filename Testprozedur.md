@@ -24,25 +24,28 @@
   * [ ] Eltern als Verwalter für ein Kind erfassen = Elternzugang
   * [ ] Neue Leiter erfassen
 * Anlässe
-  * [ ] Neuen Anlass erstellen
+  * [ ] Neuen Anlass erstellen (mit externer Anmeldung und selber abmelden)
   * [ ] Für einen Anlass anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Via Elternzugang für einen Anlass anmelden
   * [ ] Von einem Anlass abmelden -> Abmeldebestätigung per Mailtrap.io erhalten
   * [ ] Für einen Anlass extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
 * Kurse
-  * [ ] Neuen Kurs erstellen (externe Anmeldung aktivieren, Offen zur Anmeldung)
+  * [ ] Neuen Kurs erstellen (externe Anmeldung aktivieren, Offen zur Anmeldung, automatische Zuteilung)
   * [ ] Für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Für einen Kurs extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Via Elternzugang für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Export Teilnehmerliste
-* [ ] Schnellsuche
+* [ ] Schnellsuche 
+  * [ ] Leiter in Ortsgruppe wird gefunden
+  * [ ] Kind in Ortsgruppe wird nicht gefunden
+  * [ ] Eltern/Externe in Ortsgruppe werden gefunden
 * Sicherheit
   * [ ] Login senden -> Mail in Mailtrap.io erhalten
   * [ ] Passwort überschreiben - Mail in Mailtrap.io erhalten
   * [ ] Login sperren/Login entsperren -> Gibt keine Mails
   * [ ] Rollen die auf mich Zugriff haben auflisten
-  * [ ] Neuen API Key erstellen
 * API
+  * [ ] Neuen API Key erstellen
   * [ ] [Swagger UI](https://cevi.puzzle.ch/api-docs/index.html)
   * [ ] /api/groups/{id} -> Eine Gruppe abrufen
   * [ ] /api/people/{id} Personen Detail
@@ -59,6 +62,9 @@
   * [Bestandesmeldungsperiode visuelle Bugs](https://github.com/hitobito/hitobito_cevi/issues/145)
   * [Zustimmung Datenschutzerklärung wird bei Validierungsfehler wieder zurückgesetzt](https://github.com/hitobito/hitobito/issues/2873)
   * [API Aufruf führt zu "internal server error" sofern man bereits angemeldet ist](https://github.com/hitobito/hitobito/issues/2890)
+  * [Anmelden Button wird weiterhin angezeigt wenn man schon angemeldet ist](https://github.com/hitobito/hitobito/issues/2301) - Kandidat zum selber fixen
+  * [Externe Anmeldung nicht intuitiv](https://github.com/hitobito/hitobito/issues/2735)
+  * Mail gesendet am 01.11.2025 mit Nachfrage zum Verhalten des Profilbilds
 
 Behoben:
   * [ABOS: An-/Abmelden führt zu Fehlermeldung E404](https://github.com/hitobito/hitobito/issues/2632)
