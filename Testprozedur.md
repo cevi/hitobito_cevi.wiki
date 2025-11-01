@@ -4,8 +4,9 @@
 
 ## Cevi spezifisch
 
-* [ ] Bestandesmeldung
-* [ ] Spenderschutz
+* [ ] Bestandesmeldung einfordern Cevi Schweiz
+* [ ] Bestand melden als Ortsgruppe
+* [ ] Spender nicht sichtbar für Admins
 
 ## Wichtige Funktionen
 
