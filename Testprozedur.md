@@ -57,10 +57,10 @@
 ## Erfasste Issues
 
   * [Bestandesmeldungsperiode visuelle Bugs](https://github.com/hitobito/hitobito_cevi/issues/145)
-  * [ABOS: An-/Abmelden führt zu Fehlermeldung E404](https://github.com/hitobito/hitobito/issues/2632)
   * [Zustimmung Datenschutzerklärung wird bei Validierungsfehler wieder zurückgesetzt](https://github.com/hitobito/hitobito/issues/2873)
   * [API Aufruf führt zu "internal server error" sofern man bereits angemeldet ist](https://github.com/hitobito/hitobito/issues/2890)
 
 Behoben:
+  * [ABOS: An-/Abmelden führt zu Fehlermeldung E404](https://github.com/hitobito/hitobito/issues/2632)
   * [Anlass erstellen: Komisches Verhalten mit Pflichtfeld AHV-Nummer](https://github.com/hitobito/hitobito/issues/2876)
   * [Aktivierung von 2FA funktioniert nicht mit Leerzeichen im Code](https://github.com/hitobito/hitobito/issues/2874)
