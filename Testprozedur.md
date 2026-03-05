@@ -57,6 +57,7 @@
   * [Testrun für 01.10.2024](https://github.com/cevi/hitobito_cevi/issues/227)
   * [Testrun für 14.01.2025](https://github.com/cevi/hitobito_cevi/issues/234)
   * [Testrun für 04.11.2025](https://github.com/cevi/hitobito_cevi/issues/245)
+  * [Testrun für 13.01.2026](https://github.com/cevi/hitobito_cevi/issues/246)
 
 ## Erfasste Issues
 
