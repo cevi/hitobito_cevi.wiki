@@ -2,47 +2,7 @@
 
 # Automatisierte Tests
 
-Siehe https://github.com/patrickuhlmann/cevi-db-e2e
-
-abos.spec.ts
-  * Als AL: Abo erstellen und löschen
-  * Als AL: Für ein Abo an- und abmelden
-
-anlass.spec.ts
-  * Als AL: Anlass erstellen und löschen
-
-anlass-anmeldung.spec.ts
-  * Als AL: Leiter zum Anlass hinzufügen
-
-anlass-extern-anmeldung.spec.ts
-  * Externe Anmeldung für einen Anlass
-
-bestandesmeldung.spec.ts
-  * Als Admin: Bestandesmeldung für existierendes Jahr erstellen schlägt fehl
-
-kurs.spec.ts
-  * Als Mio: Neuen Kurs erstellen
-
-kurs-anmeldung.spec.ts
-  * Als Mio: Einen Leiter für einen Kurs anmelden
-
-kurs-extern-anmeldung.spec.ts
-  * Externe Kursanameldung
-
-ortsgruppe-aufbau.spec.ts
-  * Als Admin: Neue Ortsgruppe inkl. Jungschar, Stufe, Verein und Vorstand erstellen
-
-quick-search.spec.ts
-  * Als Admin: Leiter aus Ortsgruppen sind auffindbar
-  * Als Admin: Kinder aus Ortsgruppen sind nicht auffindbar
-
-rechnungen.spec.ts
-  * Als Admin: Können keine Rechnungen erstellt werden
-  * Als Finanzverantwortlicher: Neue Rechnung erstellen und stornieren
-  * Als Finanzverantwortlicher: Rechnung versenden
-
-spenderschutz.spec.ts
-  * Als Admin: Spender sind nicht sichtbar
+Siehe Beschreibungen hier: https://github.com/patrickuhlmann/cevi-db-e2e
 
 # Manuelle Tests
 
