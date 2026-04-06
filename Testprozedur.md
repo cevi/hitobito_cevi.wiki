@@ -8,16 +8,29 @@ abos.spec.ts
   * Als AL: Abo erstellen und löschen
   * Als AL: Für ein Abo an- und abmelden
 
+anlass.spec.ts
+  * Als AL: Anlass erstellen und löschen
+
+anlass-anmeldung.spec.ts
+  * Als AL: Leiter zum Anlass hinzufügen
+
+anlass-extern-anmeldung.spec.ts
+  * Externe Anmeldung für einen Anlass
+
 bestandesmeldung.spec.ts
-  * Bestandesmeldung für existierendes Jahr erstellen schlägt fehl
+  * Als Admin: Bestandesmeldung für existierendes Jahr erstellen schlägt fehl
+
+kurs.spec.ts
+  * Als Mio: Neuen Kurs erstellen
+
+kurs-anmeldung.spec.ts
+  * Als Mio: Einen Leiter für einen Kurs anmelden
+
+kurs-extern-anmeldung.spec.ts
+  * Externe Kursanameldung
 
 ortsgruppe-aufbau.spec.ts
-  * Neue Ortsgruppe inkl. Jungschar, Stufe, Verein und Vorstand erstellen
-
-personen-erfassung.spec.ts (WIP)
-  * Kind erfassen
-  * Leiter erfassen
-  * Externe erfassen
+  * Als Admin: Neue Ortsgruppe inkl. Jungschar, Stufe, Verein und Vorstand erstellen
 
 quick-search.spec.ts
   * Als Admin: Leiter aus Ortsgruppen sind auffindbar
@@ -36,6 +49,8 @@ spenderschutz.spec.ts
 ## In Mailtrap prüfen
 
   * Versendete Rechnung ok?
+  * Bestätigung für Externe Kursanmeldung erhalten?
+  * Bestätigung für Externe Anlassnamledung erhalten?
 
 ## Cevi spezifisch
 
@@ -44,22 +59,24 @@ spenderschutz.spec.ts
 
 ## Wichtige Funktionen
 
-* Ortsgruppen
-  * [ ] Eltern als Verwalter für ein Kind erfassen = Elternzugang
+personen-erfassung.spec.ts (WIP)
+  * Kind erfassen
+  * Leiter erfassen
+  * Externe erfassen
 
 * Anlässe
-  * [ ] Neuen Anlass erstellen (mit externer Anmeldung und selber abmelden)
   * [ ] Für einen Anlass anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Via Elternzugang für einen Anlass anmelden
   * [ ] Von einem Anlass abmelden -> Abmeldebestätigung per Mailtrap.io erhalten
-  * [ ] Für einen Anlass extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
 
 * Kurse
   * [ ] Neuen Kurs erstellen (externe Anmeldung aktivieren, Offen zur Anmeldung, automatische Zuteilung)
   * [ ] Für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
-  * [ ] Für einen Kurs extern anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Via Elternzugang für einen Kurs anmelden -> Anmeldebestätigung per Mailtrap.io erhalten
   * [ ] Export Teilnehmerliste
+
+* Ortsgruppen
+  * [ ] Eltern als Verwalter für ein Kind erfassen = Elternzugang
 
 * [ ] Schnellsuche 
   * [ ] Leiter in Ortsgruppe wird gefunden
@@ -71,6 +88,7 @@ spenderschutz.spec.ts
   * [ ] Passwort überschreiben - Mail in Mailtrap.io erhalten
   * [ ] Login sperren/Login entsperren -> Gibt keine Mails
   * [ ] Rollen die auf mich Zugriff haben auflisten
+
 * API
   * [ ] Neuen API Key erstellen
   * [ ] [Swagger UI](https://cevi.puzzle.ch/api-docs/index.html)
