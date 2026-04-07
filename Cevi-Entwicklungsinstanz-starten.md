@@ -1,6 +1,6 @@
-Untenstehende Prozedur wurde am 08.03.2026 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 02.02.2026 (V2.8.7) ausgelegt.
+Untenstehende Prozedur wurde am 07.04.2026 mit ArchLinux erfolgreich ausgeführt und ist für das Cevi.DB Release vom 07.04.2026 (V2.9.0) ausgelegt.
 
-<img width="205" height="121" alt="image" src="https://github.com/user-attachments/assets/e2350837-d35d-4c5b-9a1b-77a34e4acc23" />
+<img width="199" height="118" alt="image" src="https://github.com/user-attachments/assets/4384f6ee-2d04-4455-bb8d-7155520feb68" />
 
 # Vorbereiten
 
@@ -12,10 +12,10 @@ Nachfolgende Schritte laden den Hauptcode von Hitobito, die Erweiterungen der Ju
 ```
 git clone https://github.com/hitobito/development.git
 cd development
-git reset --hard 0ccd2c229c8808966e7757fb67935c54085a2309
-(cd app && git clone --branch 2.8.7 https://github.com/hitobito/hitobito.git)
-(cd app && git clone --branch 2.8.7 https://github.com/hitobito/hitobito_youth.git)
-(cd app && git clone --branch 2.8.7 https://github.com/hitobito/hitobito_cevi.git)
+git reset --hard 6b3ea5dcb00e2e8e33fa7bd5f7c66c5f8c50e34e
+(cd app && git clone --branch 2.9.0 https://github.com/hitobito/hitobito.git)
+(cd app && git clone --branch 2.9.0 https://github.com/hitobito/hitobito_youth.git)
+(cd app && git clone --branch 2.9.0 https://github.com/hitobito/hitobito_cevi.git)
 docker volume remove hitobito_bundle
 docker volume remove hitobito_yarn_cache
 docker volume create hitobito_bundle
@@ -31,7 +31,7 @@ docker compose pull
 
 Damit es beim Start keinen Fehler wegen einem fehlenden Gemfile.lock gibt
 ```
-sed -i '/- \.\/docker\/rails\/Gemfile\.lock:\/usr\/src\/app\/hitobito\/Gemfile\.lock/d' docker-compose.yml  
+sed -i '/- \.\/docker\/rails\/Gemfile\.lock:\/usr\/src\/app\/hitobito\/Gemfile\.lock/d' docker-compose.yml
 ```
 
 Im Hintergrund starten (der Rails Container blockiert jedoch bis dieser komplett gestartet ist)
